@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>무엇이든 들어드립니다!</title>
+	<style>
+		body, h1, h2, p{margin: 0; padding: 0;} 
+ @font-face {
+    font-family: 'LaundryGothic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2403-2@1.0/TTLaundryGothicR.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'LaundryGothic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2403-2@1.0/TTLaundryGothicB.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MinSans';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/MinSans-Regular.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MinSans';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/MinSans-Bold.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+}
+
+
+		body {overflow-x: hidden;
+        width: 100%;}
+
+		section{background: white; 
+				padding-left: 50px;
+				padding-right: 50px;
+				padding-top: 20px;
+				}
+
+		h1{font-family: 'LaundryGothic'; font-size: 3rem;
+					text-align: center;
+					margin: 0;
+					padding: 100px 100px;}
+
+		h2{font-family: 'MinSans'; font-size: 3rem;
+					text-align: center;
+					font-weight: 700;
+					margin: 0;
+					padding: 30px;}
+
+		.contents{
+				width: 1024px;
+				margin: 0 auto;
+				border: 0px solid blue;
+				}
+
+
+		p{font-family: 'MinSans';  font-size: 2rem;
+					font-weight: normal;
+					text-align: center;
+			padding-right: 0px;
+				position: relative;}
+
+		.ss2{background: black; color: white;}	
+		.ss3{background: white; color: black;}
+	
+		.bgimg {top: 45%;        
+				 left: 44%; width: 100%;}
+
+		.topimg {transform: translate(165%, -183%);
+				  
+				 width: 200%;       
+				 transition: transform 0.1s ease;
+				 cursor: pointer;}
+
+		.toplink {
+            top: 55%;
+            left: 44%;
+            width: 15%;
+            
+            transform: translate(-50%, -50%);
+            transition: transform 0.1s ease;
+            cursor: pointer;}
+
+		.topimg:hover {transform: translate(154%, -187%) scale(1.2);}
+
+		.ani{position: absolute;
+animation: ltor 1s infinite alternate;}
+@keyframes ltor{
+	from{transform: scale(1.0);}
+	to{transform: scale(1.12);}
+}	
+		
+
+
+		nav{background: rgba(65, 144, 255, 0.6); 
+				backdrop-filter: blur(5px);
+				position: fixed; 
+				width: 100%;
+				z-index: 999;}
+			ul{width: 400px;}
+			li{list-style-type: none;}
+			.flex{display: flex;
+				justify-content: space-between;}
+			
+			.logo a{font-family: 'LaundryGothic'; 
+				font-weight: 700;
+				font-size: 2rem;
+				display: block;
+					padding: 10px;
+					text-decoration: none;
+					color: blue;}
+
+			.menu a{font-family: 'LaundryGothic'; 
+				font-weight: 400;
+				display: block;
+					padding: 3px;
+					text-decoration: none;
+					color: blue;}
+
+			.menu a:hover{
+				background: blue; color: white; transition: all 0.4s;
+			}
+
+
+			.select a{font-family: 'LaundryGothic'; 
+				font-weight: 400;
+				display: block; 
+					padding: 3px;
+					text-decoration: none;
+					color: blue;
+
+					border-radius: 8px;}
+
+			.select a:hover{
+				background: blue; color: white; transition: all 0.4s;
+			}
+
+
+
+
+			.time-section {
+			    display: flex;
+			    justify-content: center;
+			    background: black;
+			}
+
+		
+			.time-section ul {
+			    display: flex;
+			    gap: 50px;
+			    padding: 0px;
+			    margin: 0px;
+			}
+
+			.time-section li {
+			    list-style: none;
+			}
+
+			
+			.time-section a {
+			    display: block;
+			    padding: 30px 80px;
+			    background: #EEEEEE;
+			    border-radius: 50px;
+			    text-decoration: none;
+			    text-align: center;
+			    color: black;
+			    font-family: 'MinSans';
+			    white-space: nowrap;
+			    transition: all 0.3s ease;
+			}
+
+			
+			.time-section a:hover {
+			    background: blue;
+			    color: white;
+			    transform: translateY(-5px);
+			}
+
+			
+			.time-section a:active {
+			    transform: scale(0.95);
+			}
+
+
+
+
+
+
+			.select-wrap {
+			   	display: flex;
+			    gap: 20px;
+			    overflow: hidden;
+			    padding: 5px 20px;
+			    z-index: 100;
+			}
+
+			
+			.track {
+			    display: flex;
+			    gap: 20px;
+			    width: max-content;
+			}
+
+		
+			.select-btn {
+			    flex: 0 0 auto;
+			    padding: 15px 30px;
+			    background: #EEEEEE;
+			    border-radius: 60px;
+			    cursor: pointer;
+			    transition: 0.3s;
+			    font-family: 'MinSans'; font-weight: normal;
+			}
+
+			.select-btn:hover {
+			    background: blue;
+			    color: white;
+			}
+
+		
+			.ani2 {
+			    animation: flow linear infinite;
+			     animation-duration: 30s;}	
+@keyframes flow {
+    from {transform: translateX(-10%);}
+    to {transform: translateX(-30%);}
+	}
+
+    		.reverse {
+    animation-direction: reverse;
+    z-index: 100;"
+}
+
+
+			
+			.input-box {
+				position: relative;
+			    margin: 10px auto;
+			    display: block;
+			    width: 260px;
+			    padding: 20px 60px;
+			    border-radius: 40px;
+			    font-size: 20px; 
+			    font-weight: bold;
+				text-align: center;
+				background: #EEEEEE;
+				color: #gray;
+				border: none; outline: none;
+				z-index: 200;
+				}
+
+
+			.man{position: relative;
+				padding-left: 322px;
+				width: 30%;
+				padding-top: 100px;
+
+			}
+
+			.call{position: relative;
+				background: black;
+				width: 40%;
+				margin-top: -90px;
+				padding-left: 300px;
+
+			
+
+			}
+
+
+
+
+
+
+
+
+
+
+
+			html{scroll-behavior: smooth;}
+
+			
+			
+
+
+			.footer{background: pink; color: white;
+				padding: 50px;}
+
+
+
+
+	</style>
+
+</head>
+	<body>
+		<nav>
+			<div class="contents flex">
+				<div class="logo"><a href="#" target="_blank" >무엇이든 들어드립니다!</a></div>
+				<ul class="menu flex">
+					<li><a href="#s1">프롤로그</a></li>
+					<li><a href="#s2">STEP 1</a></li>
+					<li><a href="#s3">STEP 2</a></li>
+					<li><a href="#s4">STEP 3</a></li>
+				</ul>
+			</div>
+		</nav>
+
+
+	<section id="s1">
+		<div>
+			<img class="bgimg" style="width: 100%" src="r1.png">
+			<li><a href="#s2"><img class="topimg" style="width: 19%" src="2.png"></a></li>
+		</div>
+	</section>
+
+
+
+	<section class="ss2">
+		<div>
+			<h1>다들 한 번쯤..</h1>
+			<h2>.</h2>
+			<h2>.</h2>
+			<h2 style="padding-bottom: 100px;">.</h2>
+			<p style="padding: 100px;">누군가에게 말하고 싶지만,<br>말할 수 없었던 적이 있지 않으신가요?</p>
+			<p style="padding-bottom: 100px; padding-top: 300px; padding-left: 300px; text-align: right;">애인에게 차여서 전하지 못했던..</p>
+			<p style="padding-bottom: 100px; padding-top: 300px; padding-left: 0px; text-align: left;">고민이 있지만 누구에게 말하긴 곤란했던..</p>
+			<p style="padding-top: 500px; padding-bottom: 100px;">다들 그런 경험 한 번쯤은.. 있으시죠?</p>
+
+		</div>
+	</section>
+
+
+
+	<section class="ss3">
+    <div style="position: relative; width: 100%;">
+        
+        <img style="width: 90%; margin-left: -30%; padding-top: 200px;" src="1.png">
+        
+        <img class="ani" style=" width: 16%; left: 25%; top: 280px;" src="2_1.png">
+    </div>
+</section>
+
+<section class="ss3">
+    <div style="position: relative; width: 100%;">
+        <img style="width: 30%; margin-left: 35%; padding-top: 50px;" src="3.png">
+        <img style="position: absolute; left: -58%; width: 228%; top: 20%;" src="4_1.png">
+    </div>
+</section>
+
+
+
+
+
+
+
+	<section>
+			<div class="contents" style="padding-top: 1700px;">
+				<p style="font-family: 'LaundryGothic';  font-size: 2rem; font-weight: 700; text-align: left; padding-right: 0px; color: blue;
+				position: relative;">STEP 1</p>
+				<p id="s2" style="font-size: 1.5rem; text-align: left; padding-top: 10px; padding-bottom: 50px;">전하고 싶은 사람을 고르세요!</p>
+			</div>
+	</section>
+
+
+
+
+
+	<section>
+	  <div class="track ani2">
+	    <div class="select-wrap">
+	    <div class="select-btn">이모</div>
+	    <div class="select-btn">아빠</div>
+	    <div class="select-btn">엄마</div>
+	    <div class="select-btn">할머니</div>
+	    <div class="select-btn">할아버지</div>
+	    <div class="select-btn">고모</div>
+	    <div class="select-btn">삼촌</div>
+	    <div class="select-btn">사촌동생</div>
+
+	    <div class="select-btn">이모</div>
+	    <div class="select-btn">아빠</div>
+	    <div class="select-btn">엄마</div>
+	    <div class="select-btn">할머니</div>
+	    <div class="select-btn">할아버지</div>
+	    <div class="select-btn">고모</div>
+	    <div class="select-btn">삼촌</div>
+	    <div class="select-btn">사촌동생</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="track ani2 reverse">
+		<div class="select-wrap">
+	    <div class="select-btn">전여친</div>
+	    <div class="select-btn">전남친</div>
+	    <div class="select-btn">친구</div>
+	    <div class="select-btn">옆집 오빠</div>
+	    <div class="select-btn">윗집 아줌마</div>
+	    <div class="select-btn">학교 선생님</div>
+	    <div class="select-btn">사장님</div>
+	    <div class="select-btn">학부모</div>
+
+	     <div class="select-btn">전여친</div>
+	    <div class="select-btn">전남친</div>
+	    <div class="select-btn">친구</div>
+	    <div class="select-btn">옆집 오빠</div>
+	    <div class="select-btn">윗집 아줌마</div>
+	    <div class="select-btn">학교 선생님</div>
+	    <div class="select-btn">사장님</div>
+	    <div class="select-btn">학부모</div>
+		</div>
+	</section>
+
+	<section class="contents" style="z-index: 300;">
+		<div style="padding: 60px 60px;">
+		<img class="man" src="5.png" >
+		<input type="text" class="input-box" placeholder="누구에게 전하실건가요?">
+
+		<script>
+		const buttons = document.querySelectorAll('.select-btn');
+		const input = document.querySelector('.input-box');
+		const target = document.querySelector('#target');
+
+		buttons.forEach(btn => {
+		    btn.addEventListener('click', () => {
+		        input.value = btn.innerText;
+
+			        target.scrollIntoView({
+	            behavior: 'smooth',
+	            block: 'center'
+	            });
+		    });
+		});
+		</script>
+		</div>
+		<div id="target" style="position: relative; margin-top: -80px; color: blue; padding-bottom: 100px;">
+			<h1>누구든 상관 없습니다!</h1>
+		</div>
+	</section>
+
+
+
+
+	<section class="ss2" style="background: black;">
+		<div>
+			<div class="contents">
+				<p style="font-family: 'LaundryGothic';  font-size: 2rem; font-weight: 700; text-align: right; padding-right: 0px; color: blue;
+				position: relative;">STEP 2</p>
+				<p id="s3" style="font-size: 1.5rem; text-align: right; padding-top: 10px;">시간을 골라주세요!</p>
+				<img class="call" src="6.png" >
+
+		</div>
+	</section>
+
+	<section class="time-section">
+			<ul style="margin-left: -250px; margin-top: 100px;">
+					<li><a href="#t1"> 5분</a></li>
+					<li><a href="#t1">10분</a></li>
+					<li><a href="#t1">30분</a></li>
+			</ul>
+	</section>
+
+
+	<section class="ss2" style="background: black;">
+		<div>
+			<div id="t1" style="position: relative; margin-top: -80px; color: white; padding: 300px;">
+			<h1>최대 30분으로,<br>원하는 시간을 설정합니다. </h1>
+		</div>
+	</section>
+
+
+
+
+	</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
